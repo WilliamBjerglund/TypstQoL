@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "TypstQoLAAU",
+    "version": "1.0.0",
+    "description": "A set of QoL features for typst by AAU students",
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "typst-page-navigation@local.invalid"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://typst.app/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "style.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
